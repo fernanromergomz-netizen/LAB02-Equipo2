@@ -68,7 +68,7 @@ La inversa encuentra legacy-crm porque solo tiene registro inverso (no está en 
 | whois | No: consulta al registro, no a Drupalia | No aplica | Pasivo |
 | AXFR a ns1 | Sí | 20:43:33 client 172.30.2.1 transfer of 'drupalia.lab/IN': AXFR started (y corp a las 20:45:44) | Semipasivo |
 | AXFR rechazada en ns2 | Sí | 20:43:33 client 172.30.2.1 zone transfer 'drupalia.lab/AXFR/IN' denied | Semipasivo |
-| Fuerza bruta | Muchas consultas seguidas, visibles si se registran | No aparece en las líneas revisadas | Semipasivo (ruidoso) |
+| Fuerza bruta | Muchas consultas seguidas, visibles si se registran | No aparece en las líneas revisadas | Activo |
 
 ## 4. Información de la web
 

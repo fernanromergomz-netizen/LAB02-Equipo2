@@ -10,10 +10,10 @@ Hemos comprobado qué puede averiguar sobre Drupalia cualquier persona desde fue
 
 | Campo | Valor |
 |---|---|
-| Equipo | Equipo 2: Fernando, Lucas y Javi |
-| Roles Sesión 01 | Fernando (documentalista) / Lucas (operador) |
-| Roles Sesión 02 | Fernando (operador) / Lucas (documentalista) |
-| Fechas | 10/12/2026 |
+| Equipo | Equipo 2 |
+| Roles Sesión 01 | Fernando (operador) / Lucas (documentalista) |
+| Roles Sesión 02 | Fernando (documentalista) / Lucas (operador) |
+| Fechas | 9/12/2026 y 10/12/2026 |
 | Objetivo | drupalia.lab; 172.30.2.53, 172.30.2.54 y 172.30.2.80 |
 | Permitido | DNS, AXFR, fuerza bruta e inversa en 172.30.2.0/24; análisis web; recon-ng contra drupalia.lab; AXFR a zonetransfer.me |
 | Prohibido | Otras IP o dominios, escaneo de puertos, uso de credenciales, denegación de servicio |
